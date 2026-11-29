@@ -2,7 +2,7 @@ Bachelor's of Science Computer Science, Isaiah Jacob Winston-Thompson, Marquette
 
 (Function of Programs)
 
-(Video Frames Resizer)
+(Video Frames Averager)
 
 (Takes The Average Color of The Average Overall Color of Every 4 Frames of A Video And Maps That Average Color To One Of The Following 16 Colors)
 
