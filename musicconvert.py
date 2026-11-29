@@ -313,11 +313,11 @@ if __name__ == "__main__":
     audio_data = TempoLock60BPM(target_bpm=60.0).process(audio_data, sample_rate)
 
     print("3/7 Locking ALL frequencies (0 Hz to Nyquist) to C major scale...", flush=True)
-    scale_lock = ScalePitchQuantizer(root_note="A", scale_type="minor", n_fft=16384)
+    scale_lock = ScalePitchQuantizer(root_note="G", scale_type="minor", n_fft=8192)
     audio_data = scale_lock.process(audio_data, sample_rate)
 
     print("4/7 Constraining decibels (66-70 dB)...", flush=True)
-    audio_data = DecibelConstrainer(min_db=66.0, max_db=58.4, reference_spl=70.0).process(audio_data, sample_rate)
+    audio_data = DecibelConstrainer(min_db=58.4.0, max_db=70.0, reference_spl=70.0).process(audio_data, sample_rate)
 
     print("5/7 Applying bit depth & even-float quantization...", flush=True)
     audio_data = BitDepthReducer(target_bits=16).process(audio_data)
