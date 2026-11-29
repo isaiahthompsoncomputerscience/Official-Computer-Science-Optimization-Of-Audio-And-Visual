@@ -7,19 +7,34 @@ Bachelor's of Science Computer Science, Isaiah Jacob Winston-Thompson, Marquette
 (Takes The Average Color of The Average Overall Color of Every 4 Frames of A Video And Maps That Average Color To One Of The Following 16 Colors)
 
 (1. 0, 0, 255 — Pure Blue)
+
 (2. 0, 95, 255 — Cerulean Blue)
+
 (3. 0, 191, 255 — Sky Blue)
+
 (4. 0, 255, 223 — Aquamarine / Cyan)
+
 (5. 0, 255, 127 — Mint Green)
+
 (6. 0, 255, 31 — Kelly Green)
+
 (7. 63, 255, 0 — Lime Green)
+
 (8. 159, 255, 0 — Chartreuse)
+
 (9. 255, 255, 0 — Pure Yellow)
+
 (10. 255, 159, 0 — Safety Orange)
+
 (11. 255, 63, 0 — Red-Orange)
+
 (12. 255, 0, 31 — Pure Red)
+
 (13. 255, 0, 127 — Fuchsia / Pink)
+
 (14. 255, 0, 223 — Magenta)
+
 (15. 191, 0, 255 — Deep Purple)
+
 (16. 95, 0, 255 — Indigo / Violet)
 
