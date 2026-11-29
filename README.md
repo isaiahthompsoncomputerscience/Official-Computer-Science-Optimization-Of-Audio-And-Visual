@@ -51,5 +51,3 @@ Bachelor's of Science Computer Science, Isaiah Jacob Winston-Thompson, Marquette
 (Takes All Image Frames From Any Video And Converts Them To 2x2, 4x4, and 512x512 Pixel Frames, Mapping All Pixel Colors To The Closest One of The 8192 : 2¹³ : Colors)
 
 (Advantages : 1D Pure Hue Angle Matching : Ignores brightness and Saturation)
-
-(Advantages :)
