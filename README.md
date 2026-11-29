@@ -38,3 +38,6 @@ Bachelor's of Science Computer Science, Isaiah Jacob Winston-Thompson, Marquette
 
 (16. 95, 0, 255 — Indigo / Violet)
 
+(Image Grid)
+
+(Takes All Image Frames From Any Video And Converts Them To 2x2, 4x4, and 128x128 Pixel Frames, Mapping All Pixel Colors To The Closest One of The 16 Colors)
