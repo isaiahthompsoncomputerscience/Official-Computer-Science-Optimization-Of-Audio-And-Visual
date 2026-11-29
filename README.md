@@ -38,7 +38,7 @@ Bachelor's of Science Computer Science, Isaiah Jacob Winston-Thompson, Marquette
 
 (16. 95, 0, 255 — Indigo / Violet)
 
-(Advantages :)
+(Advantages : RGB Euclidean Distance : Captures Overall Brightness and Tint :  )
 
 (Image Grid)
 
