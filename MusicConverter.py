@@ -317,7 +317,7 @@ if __name__ == "__main__":
     audio_data = scale_lock.process(audio_data, sample_rate)
 
     print("4/7 Constraining decibels (66-70 dB)...", flush=True)
-    audio_data = DecibelConstrainer(min_db=58.4.0, max_db=70.0, reference_spl=70.0).process(audio_data, sample_rate)
+    audio_data = DecibelConstrainer(min_db=58.4, max_db=70.0, reference_spl=70.0).process(audio_data, sample_rate)
 
     print("5/7 Applying bit depth & even-float quantization...", flush=True)
     audio_data = BitDepthReducer(target_bits=16).process(audio_data)
