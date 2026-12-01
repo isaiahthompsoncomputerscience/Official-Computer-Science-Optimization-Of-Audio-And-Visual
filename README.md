@@ -51,3 +51,11 @@ Bachelor's of Science Computer Science, Isaiah Jacob Winston-Thompson, Marquette
 (Takes All Image Frames From Any Video And Converts Them To 2x2, 4x4, and 512x512 Pixel Frames, Mapping All Pixel Colors To The Closest One of The 8192 : 2¹³ : Colors)
 
 (Advantages : 1D Pure Hue Angle Matching : Ignores brightness and Saturation)
+
+(IsiwarePerfectImageFinderMobile)
+
+(Finds The Permutation Number of Any Image In Scientific, And BASE 64 Form : (A-Z:0-9:a-z:$:+) of The Original Image And The 32x32, 16 Color Version : Generates The 32x32 Pixel Version As WWll) 
+
+(Example BASE 64 Image String)
+
+(uYiJmZmZmJmpmZmZmZmYiLqIiZmZqqmJqZmZmZmZmIi6mImZmaqpiamZmZmZmZg4qpiImZmqqYmpmZmZmZmI2KqYiJmZqqiJmZqZmZmIg4irmIiZlBqpiJmZqZmYiIiIq8iZQREXERGpmamZmIiIiKupmRARFxERGZmZmZiIiIirqXcQERkRERmZmZmYiIiIq7lEEBEZEREZmZmZmYiIiLu8JBARGRERGZmZmZmZiIjLvEQRARlBERqpmZmZmYiIy7pEEQAZQREaqpmZmZmIiMu7RBERGUERGqqZmZmZiIjLu8QRAAERERqqqZmZmYiIy7vEERpqqZEaqqmZmZmYiMu7pBFEd3d3qqqpmZmZmIi7u7RERER3d5qqqZmZmZiIu7u0QUREREeqqqmZmZmYiLu7tEFEZEFHqqqpmZmZmIiru7FBRGRBFKqqqZmZmZMzq7u$QWpkQRSqqqqZmZmTM6qUFEFqREQRqqqqmZmZkzOpmURBZkREEaqqqqmZmXMzqZl0QRR0RBGqqqqpmZlyM6mZdEERl0QRqqqqqpmZciOZmXRBZqpREaqqqqqZmSIimaqqqhaqoRGqqqqqqZciIpmqqrUaqqoBqqqqqqqUIiKqqqq6u6qqqqqqqqqqpCIiqqqqu6qqqqqqqqqqqqRCIqqqq6qqqqqqqqqqqqpmQiI)
