@@ -54,7 +54,7 @@ Bachelor's of Science Computer Science, Isaiah Jacob Winston-Thompson, Marquette
 
 (IsiwarePerfectImageFinderMobile)
 
-(Finds The Permutation Number of Any Image In Scientific, And BASE 64 Form : (A-Z:0-9:a-z:$:+) of The Original Image And The 32x32, 16 Color Version : Generates The 32x32 Pixel Version As WWll) 
+(Finds The Permutation Number of Any Image In Scientific, And BASE 64 Form : (A-Z:0-9:a-z:$:+) of The Original Image And The 32x32, 16 Color Version : Generates The 32x32 Pixel Version As Well) 
 
 (Example : Scientific Notation : Numbbers)
 
