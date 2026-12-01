@@ -68,3 +68,7 @@ After  (Scientific) : 7.569100291537910e+1232
 (ImagePixelEvenerMobileOnly)
 
 (Takes Any Image And Evenly Spaces All Pixels In Each Horizontal Row)
+
+(PerfectImage512Colors256Size)
+
+(Takes Any Image And Converts It's Pixel Color Values To 512 Colors Derived From The 16 Colors Above And A 256x256 Pixel Grid Size)
