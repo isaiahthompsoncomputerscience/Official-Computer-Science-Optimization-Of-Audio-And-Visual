@@ -1,0 +1,10 @@
+prompt = (
+    "young East Asian girl, dark hair, high bun, pigtails, "
+    "plain white graphic t-shirt, black shorts, indoors,"
+    "8k uhd"
+)
+ 
+negative_prompt = (
+    "extra limbs, extra legs, fused fingers, deformed hands, missing foot, floating leg, "
+    "bad anatomy, distorted proportions, blurry, low quality, cartoon, 3d render"
+)
