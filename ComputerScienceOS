@@ -21,3 +21,5 @@ negative_prompt = (
     "extra limbs, extra legs, fused fingers, deformed hands, missing foot, floating leg, "
     "bad anatomy, distorted proportions, blurry, low quality, cartoon, 3d render"
 )
+
+generator = torch.Generator(device=device).manual_seed(128)
