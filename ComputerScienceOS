@@ -8,3 +8,16 @@ negative_prompt = (
     "extra limbs, extra legs, fused fingers, deformed hands, missing foot, floating leg, "
     "bad anatomy, distorted proportions, blurry, low quality, cartoon, 3d render"
 )
+
+pipe.set_ip_adapter_scale(0.25)
+
+prompt = (
+    "young East Asian girl, dark hair, high bun, pigtails, "
+    "sports bra, short blue leggings, indoors"
+    
+)
+ 
+negative_prompt = (
+    "extra limbs, extra legs, fused fingers, deformed hands, missing foot, floating leg, "
+    "bad anatomy, distorted proportions, blurry, low quality, cartoon, 3d render"
+)
