@@ -1,0 +1,8 @@
+=== 3D Mesh Cutting-Plane Anthropometric Report ===
+Source Mesh           : reconstructed_body.obj
+Total Mesh Height     : 1.585 m (5 ft 2.4 in / 62.4 in)
+Chest Circumference   : 377.0 cm (148.4 in)
+Waist Circumference   : 511.7 cm (201.5 in)
+Hip Circumference     : 506.6 cm (199.4 in)
+Thigh Circumference   : 38.0 cm (15.0 in)
+Waist-to-Hip Ratio    : 1.01
